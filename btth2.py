@@ -10,6 +10,9 @@ Tài khoản của bạn: {user:,} VND
 """)
 
 
+
+
+
 def deposit_money(amount):
     global atm_vault_balance, user_account_balance
 
@@ -115,3 +118,7 @@ while True:
         case 4:
             print("Cảm ơn quý khách đã sử dụng dịch vụ!")
             break
+
+
+
+        
